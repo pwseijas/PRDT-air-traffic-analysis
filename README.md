@@ -1,7 +1,6 @@
 # Project: Air traffic Data Analysis
 
-## ⚠️ Known issues
-Windows users may encounter issues with line endings when running the scripts. To resolve this, you can use the following command to convert the line endings to Unix format:
+### Windows users may encounter issues with line endings CRLF. The following command converts the line endings to Unix format:
 ```
 PRDT-air-traffic-analysis-utad/scripts$ sed -i 's/\r$//' *
 ```
