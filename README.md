@@ -1,10 +1,5 @@
 # Project: Air traffic Data Analysis
 
-### Windows users may encounter issues with line endings CRLF. The following command converts the line endings to Unix format:
-```
-PRDT-air-traffic-analysis-utad/scripts$ sed -i 's/\r$//' *
-```
-
 ## 📁 Folder structure
 ```
 └── 📁PRDT-analisis-trafico-aereo
